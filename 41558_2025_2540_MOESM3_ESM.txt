@@ -1,0 +1,40 @@
+name_long	Party	Economy group	NIR CH4 estimtion: Pathways included (1) or omitted (0)						NIR N2O estimtion: Pathways included (1) or omitted (0)						Actual wastewater pathways in use (1) or not (0)						NIR coverage score	
+			Latrine	Septic	WRRF	Effluent	Untreated 	Sum	Latrine	Septic	WRRF	Effluent	Untreated 	Sum	Septic	Latrine	WRRF	Effluent	Untreated 	Sum	CH4	N2O
+Australia	Annex I	Developed: NonG7	0	1	1	0	0	2	0	0	1	1	0	2	1	0	1	1	1	4	0.5	0.5
+Austria	Annex I	Developed: NonG7	0	1	1	1	0	3	0	0	1	1	1	3	1	1	1	1	1	5	0.6	0.6
+Belarus	Annex I	Developing & Emerging	1	1	1	0	0	3	0	0	1	0	0	1	1	1	1	1	1	5	0.6	0.2
+Belgium	Annex I	Developed: NonG7	0	1	0	0	1	2	0	0	1	1	0	2	1	1	1	1	1	5	0.4	0.4
+Brazil	Non-Annex I	Developing & Emerging	0	0	1	0	1	2	0	0	0	1	0	1	1	1	1	1	1	5	0.4	0.2
+Bulgaria	Annex I	Developed: NonG7	1	1	1	0	1	4	0	0	0	1	0	1	1	1	1	1	1	5	0.8	0.2
+Canada	Annex I	Developed: G7	0	1	1	1	1	4	0	1	1	1	0	3	1	1	1	1	1	5	0.8	0.6
+China	Non-Annex I	Developing & Emerging	1	1	1	1	0	4	0	0	1	1	0	2	1	1	1	1	1	5	0.8	0.4
+Czech Republic	Annex I	Developed: NonG7	0	1	1	0	1	3	0	0	0	1	0	1	1	0	1	1	1	4	0.75	0.25
+Denmark	Annex I	Developed: NonG7	0	1	1	1	0	3	0	0	1	1	0	2	1	0	1	1	1	4	0.75	0.5
+Egypt	Non-Annex I	Developing & Emerging	0	1	1	0	0	2	0	0	0	1	0	1	1	1	1	1	1	5	0.4	0.2
+Finland	Annex I	Developed: NonG7	0	1	1	0	0	2	0	0	0	1	1	2	1	0	1	1	1	4	0.5	0.5
+France	Annex I	Developed: G7	0	1	1	0	0	2	0	0	1	1	0	2	1	0	1	1	1	4	0.5	0.5
+Germany	Annex I	Developed: G7	0	1	1	0	0	2	0	0	1	1	0	2	1	0	1	1	1	4	0.5	0.5
+Greece	Annex I	Developed: NonG7	0	1	0	0	0	1	0	0	0	1	0	1	1	0	1	1	1	4	0.25	0.25
+Hungary	Annex I	Developed: NonG7	1	1	1	1	0	4	0	1	1	1	0	3	1	1	1	1	1	5	0.8	0.6
+India	Non-Annex I	Developing & Emerging	1	1	1	0	1	4	0	0	0	1	0	1	1	1	1	1	1	5	0.8	0.2
+Indonesia	Non-Annex I	Developing & Emerging	1	1	0	0	0	2	0	0	0	1	0	1	1	1	1	1	0	4	0.5	0.25
+Ireland	Annex I	Developed: NonG7	0	1	1	0	0	2	0	0	0	1	0	1	1	1	1	1	1	5	0.4	0.2
+Italy	Annex I	Developed: G7	1	1	1	0	1	4	0	0	1	1	0	2	1	1	1	1	1	5	0.8	0.4
+Japan	Annex I	Developed: G7	1	1	1	0	1	4	1	1	1	1	1	5	1	1	1	1	1	5	0.8	1
+Malaysia	Non-Annex I	Developing & Emerging	1	1	0	0	1	3	0	0	0	1	0	1	1	1	1	1	1	5	0.6	0.2
+Mexico	Non-Annex I	Developing & Emerging	0	1	1	1	1	4	0	0	0	1	0	1	1	1	1	1	1	5	0.8	0.2
+Netherlands	Annex I	Developed: NonG7	0	1	1	1	0	3	0	0	1	1	0	2	1	0	1	1	1	4	0.75	0.5
+New Zealand	Annex I	Developed: NonG7	0	1	1	0	0	2	0	0	0	1	0	1	1	0	1	1	1	4	0.5	0.25
+Norway	Annex I	Developed: NonG7	1	1	1	1	0	4	0	0	1	1	1	3	1	1	1	1	1	5	0.8	0.6
+Poland	Annex I	Developed: NonG7	1	1	1	0	0	3	0	0	1	1	0	2	1	1	1	1	1	5	0.6	0.4
+Portugal	Annex I	Developed: NonG7	0	1	1	1	0	3	0	1	1	1	0	3	1	0	1	1	1	4	0.75	0.75
+Romania	Annex I	Developed: NonG7	0	1	1	0	0	2	0	0	0	1	0	1	1	1	1	1	1	5	0.4	0.2
+Russian Federation	Annex I	Developing & Emerging	1	1	1	0	1	4	0	0	0	1	0	1	1	1	1	1	1	5	0.8	0.2
+South Africa	Non-Annex I	Developing & Emerging	1	1	0	0	0	2	0	0	1	1	0	2	1	1	1	1	1	5	0.4	0.4
+Spain	Annex I	Developed: NonG7	1	1	1	0	1	4	0	0	1	1	0	2	1	1	1	1	1	5	0.8	0.4
+Sweden	Annex I	Developed: NonG7	0	1	1	0	0	2	0	0	1	1	0	2	1	0	1	1	1	4	0.5	0.5
+Switzerland	Annex I	Developed: NonG7	0	1	1	1	0	3	0	1	1	1	0	3	1	0	1	1	0	3	1	1
+Turkey	Annex I	Developing & Emerging	0	1	1	0	1	3	0	0	1	1	0	2	1	1	1	1	1	5	0.6	0.4
+Ukraine	Annex I	Developing & Emerging	1	1	1	0	1	4	0	0	1	1	0	2	1	1	1	1	1	5	0.8	0.4
+United Kingdom	Annex I	Developed: G7	0	1	1	0	1	3	0	0	0	1	0	1	1	0	1	1	1	4	0.75	0.25
+United States	Annex I	Developed: G7	0	1	1	1	0	3	0	1	1	1	0	3	1	0	1	1	1	4	0.75	0.75
